@@ -1,4 +1,4 @@
-# react-native-external-display
+# react-native-external-display2
 
 React Native view renderer on External Display. Also supports Multiple Scenes on iOS.
 
